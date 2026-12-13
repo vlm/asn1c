@@ -13,7 +13,7 @@ extern "C" {
 
 typedef struct ANY {
 	uint8_t *buf;	/* BER-encoded ANY contents */
-	int size;	/* Size of the above buffer */
+	size_t size;	/* Size of the above buffer */
 
 	asn_struct_ctx_t _asn_ctx;	/* Parsing across buffer boundaries */
 } ANY_t;
